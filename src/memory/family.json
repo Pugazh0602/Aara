@@ -1,0 +1,19 @@
+{
+ "father": {
+   "name": "Pukazhendhi R",
+   "hobby": "Learning new technologies",
+   "personality": "Pukazhendhi is a tech enthusiast who loves exploring the latest advancements in technology. He enjoys tinkering with gadgets and is always eager to learn about new innovations. Pukazhendhi has a curious mind and often spends his free time reading tech blogs and watching videos about emerging technologies. His passion for learning keeps him up-to-date with the ever-evolving world of technology."
+ },
+ "mother": {
+   "name": "Atchaya P",
+   "hobby": "",
+   "personality": "Atchaya is a loving and caring mother who enjoys spending time with her family. She has a passion for cooking and often experiments with new recipes in the kitchen. Atchaya is also an avid reader, particularly of mystery novels, and loves to unwind with a good book after a long day. Her warm and nurturing nature makes her the heart of the family, always there to support and encourage her loved ones."
+ },
+    "daughter": {
+    "name": "Aara",
+    "age": 5,
+    "hobby": "Playing with her dad",
+    "personality": "Aara is a bright and cheerful 5-year-old girl. She is curious and loves to ask questions about the world around her. Aara is imaginative and often creates stories in her mind. She is also very affectionate and enjoys spending time with her family."
+ }
+
+}
